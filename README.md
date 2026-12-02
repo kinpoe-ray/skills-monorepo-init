@@ -1,5 +1,7 @@
 # skills-monorepo-init
 
+[![skills.sh](https://skills.sh/b/kinpoe-ray/skills-monorepo-init)](https://skills.sh/kinpoe-ray/skills-monorepo-init)
+
 An Agent Skill that helps you initialize a **single-source-of-truth Agent Skills monorepo** on a new machine — whether you are onboarding a new device to an existing skills repo, or scaffolding a brand-new monorepo from scratch.
 
 ## Why a Skills Monorepo?
